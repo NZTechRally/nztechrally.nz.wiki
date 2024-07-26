@@ -1,5 +1,3 @@
-# Adding and using an icon
-
 [Technique by Christopher Kirk-Nielsen](https://chriskirknielsen.com/blog/manage-your-svg-files-with-eleventys-render-plugin/#updated-method)
 
 1. Add `.svg` file to `src/_includes/svg/`
