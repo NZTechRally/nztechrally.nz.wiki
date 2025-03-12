@@ -12,7 +12,7 @@
 
 1. Import sponsor's logo into Figma. If you have access to our Figma files, we usually do this in [NZTR Editable social Figma](https://www.figma.com/design/smzcaxQgaTVf7gcOJPv2V6/NZ-Tech-Rally---Editable-social-assets?node-id=1002-91&t=rvzTyWSRAJ2aOn5R-0)
 
-2. Crop space around the logo itself down as much as possible. Leave 1px gap between edge of the cropped logo, and edge of the frame. Sometimes the logo has fuzzy edges that need the extra px to make keep its curve/shape.
+2. Crop space around the logo itself down as much as possible. Leave 1px gap between edge of the cropped logo, and edge of the frame. Sometimes the logo has fuzzy edges that need that extra 1px to retrain its curve/shape.
 
 3. (optional) Line the logo frame up with other sponsors to check the alignment, and scale the logo up/down until it looks even with other logo in the same sponsorship level. Some logo have thinner/thicker typeface or weird shape. So even if they're technically the same size as other logo, they may look a lot smaller or larger. 
 
