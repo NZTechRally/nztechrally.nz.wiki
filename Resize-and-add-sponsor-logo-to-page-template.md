@@ -31,7 +31,7 @@
 
     ![image](https://github.com/user-attachments/assets/bd12afe7-075e-4df7-81ae-445d4becade4)
   
-4. Name the frame `sponsorname-logo`
+4. Name the frame `SPONSORNAME-LOGO`. (Prefer all lowercase asset naming)
 
     ![image](https://github.com/user-attachments/assets/c133c3cd-8d7d-40cb-83d5-675ae4ec54b1)
 
@@ -42,4 +42,24 @@
 
 ## How to update the website
 
-// TODO
+1. Add prepared `.png` logo to `src/assets/images/sponsors/` directory
+
+2. In `src/_includes/partials/schema.njk`, replace the last line with sponsor's schema:
+  ```diff
+  - }
+  + },
+  + {
+  +   "@type": "Organization",
+  +   "name": "SPONSOR_NAME",
+  +   "url": "SPONSOR_URL"
+  + }
+  ```
+
+3. In `src/_includes/partials/sponsors.njk`, add sponsor's logo link at the end of that sponsorship level's row
+  ```njk
+    <li class="sponsor-list-item">
+      <a class="sponsor-list-item-link" rel="external" href="SPONSOR_URL">
+        <img src="{{ '/assets/images/sponsors/SPONSORNAME-LOGO.png' | url }}" alt="SPONSOR_NAME" />
+      </a>
+    </li>
+  ```
