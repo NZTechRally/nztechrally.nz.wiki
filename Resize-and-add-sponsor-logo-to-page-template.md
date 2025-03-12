@@ -1,6 +1,7 @@
 ## Prerequisites
 
 1. High resolution files from sponsors. We usually ask for an `.svg` and `.png`, so we can check if we accidentally distort the `.svg` during the resize process
+
 2. Handy design tool. We usually use Figma and instructions will assume you do too. But if you don't have access, look for a tool which:
     - Can work with the highest resolution logo file type.
       Sometimes sponsors give you small `.png` files along with the scalable `.svg`. Not all basic tools will accept `.svg`
