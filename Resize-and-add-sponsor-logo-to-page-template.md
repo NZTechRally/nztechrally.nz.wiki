@@ -14,14 +14,30 @@
 
 2. Crop space around the logo itself down as much as possible. Leave 1px gap between edge of the cropped logo, and edge of the frame. Sometimes the logo has fuzzy edges that need that extra 1px to retrain its curve/shape.
 
-3. (optional) Line the logo frame up with other sponsors to check the alignment, and scale the logo up/down until it looks even with other logo in the same sponsorship level. Some logo have thinner/thicker typeface or weird shape. So even if they're technically the same size as other logo, they may look a lot smaller or larger. 
+    ![image](https://github.com/user-attachments/assets/ecbcab3e-8cfc-415b-849f-8c59f44750dd)
+    
+    Note: This animation gif instruction below loops twice.
+    
+    ![2025-03-12_22-15-04 (2)](https://github.com/user-attachments/assets/eb815ce0-5c6f-4192-8fc6-22b274add099)
 
-4. Scaled resize logo's frame to the size which depends on their sponsorship level.
+3. Resize logo's frame to the size which depends on their sponsorship level. Ensure it's a scaled resize; do not stretch the logo.
     - Platinum: 110px max height
     - Gold: 80px max height
     - Silver: 50px max height
+
+    ![image](https://github.com/user-attachments/assets/5b124472-2a58-4f04-9035-c3f7f394fe03)
+
+    Note: Line the logo frame up with other sponsors to check the alignment, and scale the logo up/down until it looks even with other logo in the same sponsorship level. Some logo have thinner/thicker typeface or weird shape. So even if they're technically the same size as other logo, they may look a lot smaller or larger.
+
+    ![image](https://github.com/user-attachments/assets/bd12afe7-075e-4df7-81ae-445d4becade4)
   
-5. Name the frame to `sponsorname-logo`, and export the frame as `.png`
+4. Name the frame `sponsorname-logo`
+
+    ![image](https://github.com/user-attachments/assets/c133c3cd-8d7d-40cb-83d5-675ae4ec54b1)
+
+5. Select 2x resolution, and export the frame as `.png`. This will help keep the logo looking crisp when loaded on hi-res phones.
+
+    ![image](https://github.com/user-attachments/assets/738d4f24-44d9-46c2-af4b-e9f04b44a0bd)
 
 
 ## How to update the website
